@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | Quivic</title>
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+
+<body>
+  <div class="dashboard">
+
+    <div class="top-bar">
+      <h1>Quivic</h1>
+      <button id="themeToggle">🌙</button>
+    </div>
+
+    <p id="userEmail"></p>
+
+    <div class="add-task">
+      <input id="taskInput" type="text" placeholder="Add a new task..." />
+      <button id="addTaskBtn">Add</button>
+    </div>
+
+    <div class="controls">
+      <input id="searchInput" type="text" placeholder="Search tasks..." />
+      <select id="statusFilter">
+        <option value="all">All</option>
+        <option value="pending">Pending</option>
+        <option value="completed">Completed</option>
+      </select>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <button id="logoutBtn">Logout</button>
+  </div>
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="firebase/config.js"></script>
+
+  <!-- App Logic -->
+  <script src="js/tasks.js"></script>
+  <script src="js/ui.js"></script>
+
+</body>
+</html>
